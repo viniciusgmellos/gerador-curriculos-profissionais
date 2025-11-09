@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+:root{ --primary:#0d6efd; --bg:#f8f9fa; --card:#ffffff; --text:#212529; }
+*{font-family:'Poppins',sans-serif;}
+body{background:var(--bg);color:var(--text);margin-bottom:30px;}
+.navbar-brand{font-weight:600;}
+.card {border-radius:10px;}
+.resume-card{border:3px solid var(--primary); max-width:900px; margin:auto;}
+.avatar{width:80px;height:80px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:600;}
+footer{opacity:0.8;}
+.dark-mode{ --primary:#4dabf7; --bg:#121212; --card:#1e1e1e; --text:#e9ecef; background:#121212; color:var(--text); }
+@media print { nav, footer, #toggleDark, .btn { display:none !important; } .resume-card{border:none; box-shadow:none;} }
